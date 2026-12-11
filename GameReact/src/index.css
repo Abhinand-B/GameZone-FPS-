@@ -1,0 +1,49 @@
+/* Global base. Page-specific styles live in App.css and Home.css. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+  font-size: 18px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background: #0a0d0b;
+  color: #f2f6f3;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* The app fills the whole window: no fixed width, no borders, no centred text */
+#root {
+  min-height: 100vh;
+  min-height: 100svh;
+  text-align: left;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
